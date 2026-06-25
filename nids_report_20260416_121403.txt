@@ -1,0 +1,18 @@
+=====================================
+        NIDS SECURITY REPORT
+=====================================
+
+Generated On: 2026-04-16 12:14:03.578089
+
+---- SUMMARY ----
+Normal Traffic     : 1
+Suspicious Traffic : 1
+Attack Traffic     : 1
+
+---- LAST 10 EVENTS ----
+[12:10:45] IP: 192.168.127.84 | Type: Normal | Status: Normal | Score: 150.0 | Confidence: 15.0%
+[12:11:01] IP: 192.168.55.69 | Type: R2L Attack | Status: Suspicious | Score: 750.0 | Confidence: 75.0%
+[12:11:20] IP: 192.168.167.101 | Type: Probe Attack | Status: Attack | Score: 1222.22 | Confidence: 100%
+
+=====================================
+End of Report
